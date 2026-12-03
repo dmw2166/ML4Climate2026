@@ -11,12 +11,15 @@ root: intro
 # part per teaching week. Data preprocessing spans Weeks 2 and 3 and is one
 # part. Week 8 is fall break and has no part. Week 14 is the last class. The
 # schedule was pushed back one week in late September 2026 and the ethics and
-# policy week was dropped to make room.
+# policy week was dropped to make room. It came back as Week 13 in December.
 #
-# In November 2026 the last three weeks were rearranged. The CNN lecture filled
-# Week 11, so recurrent networks moved to Week 12, generative models to Week 13,
-# and Week 14 is foundation models with the carbon-cost notebook. Emulation,
-# forecasting, and physics-informed ML stay listed in Week 14 as reading.
+# In November 2026 the CNN lecture filled Week 11, so recurrent networks moved
+# to Week 12. In December 2026 the last two weeks were set. Week 13 is the
+# climate impacts and ethics of AI: mostly readings and discussion, with the
+# carbon-cost notebook as its one live-coding session. Week 14 is foundation
+# models, with emulation, forecasting, and physics-informed ML listed as
+# reading. Generative models are not taught in class and sit in an Extra part
+# after Week 14.
 #
 # Assignments follow the syllabus convention: the assignment listed under a
 # week is DUE the Monday of the following week and covers that week's material.
@@ -106,21 +109,26 @@ parts:
     - file: tutorials/week12-rnn_tutorial
     # No assignment: Assignment 10 is due this week.
 
-  - caption: "Week 13 — Deep Learning: Generative Models"
+  - caption: "Week 13 — AI, Climate Impacts, and Ethics"
     chapters:
-    - file: lectures_ML/AdvancedTopics/generativemodels
-    - file: lectures_ML/AdvancedTopics/vaes
-    - file: lectures_ML/AdvancedTopics/gansdiffusion
-    - file: tutorials/week12-generative_tutorial     # file name predates the November reshuffle
-    # No assignment: Assignment 11 was dropped.
+    - file: lectures_ML/Ethics/ethics
+    - file: tutorials/week14-carbon-cost-tutorial    # file name predates the December reshuffle
+    # No assignment.
 
   - caption: "Week 14 — Foundation Models for Weather and Climate"
     chapters:
     - file: lectures_ML/FoundationModels/foundationmodels   # stub
-    - file: tutorials/week14-carbon-cost-tutorial
     # Reading, not covered in class:
     - file: lectures_ML/Emulation/emulation
-    - file: tutorials/week13-emulation_tutorial
+    - file: tutorials/week13-emulation_tutorial      # file name predates the reshuffles
     - file: lectures_ML/Applications/forecasting            # stub
     - file: lectures_ML/AdvancedTopics/physicsai
     # No assignment.
+
+  # Not covered in class.
+  - caption: "Extra — Generative Models"
+    chapters:
+    - file: lectures_ML/AdvancedTopics/generativemodels
+    - file: lectures_ML/AdvancedTopics/vaes
+    - file: lectures_ML/AdvancedTopics/gansdiffusion
+    - file: tutorials/week12-generative_tutorial     # file name predates the reshuffles
