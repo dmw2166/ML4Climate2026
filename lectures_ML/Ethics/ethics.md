@@ -171,13 +171,6 @@ The authors list these limitations themselves.
    gains for fossil fuels. The authors say the results show the direction and rough size of
    the effect, not a forecast. Two of the authors work for the Enabled Emissions Campaign, a
    group that works on AI's role in fossil fuel production. Read it critically.
-3. Gupta et al. (2026). MAUSAM: an observations-focused assessment of global AI weather
-   prediction models during the South Asian monsoon. *Journal of Advances in Modeling Earth
-   Systems*. <https://doi.org/10.1029/2025MS005568>.
-   Most AI weather models are scored against ERA5, the reanalysis they were trained on. This
-   paper scores seven of them against rain gauges and weather stations over South Asia
-   instead. The models show real skill but miss finer-scale features and underpredict
-   extreme rain.
 
 ## Background: three ways AI affects the climate
 
@@ -262,8 +255,7 @@ Questions for this case:
 2. AI weather models are trained on ERA5, the fifth reanalysis from the European Centre for
    Medium-Range Weather Forecasts. A reanalysis blends observations with a weather model,
    and where observations are sparse, much of it comes from the model. What can a single
-   global skill score hide? Gupta et al. (2026) checked seven models against rain gauges
-   instead. How would you check a model for a region you care about?
+   global skill score hide? How would you check a model for a region you care about?
 3. The convolutional networks that find methane plumes in satellite images (Week 11) can
    also help find oil and gas, and Alpine et al. (2026) estimate that AI's help to fossil
    fuel producers outweighs its help to renewables. Is a climate scientist responsible for
