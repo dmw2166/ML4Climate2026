@@ -5,18 +5,9 @@ week asks two different questions. What does artificial intelligence (AI) cost t
 and the communities that live next to its infrastructure? And what responsibilities come
 with building machine learning (ML) models that people will act on?
 
-There is little code this week. Most of the class is discussion, so do the required reading
-before Monday.
+There is little code this week. Most of the class is discussion.
 
-## Plan for class
-
-| Part | Length | What we do |
-| --- | --- | --- |
-| 1 | 45 min | Live coding: [the carbon cost of a model](../../tutorials/week14-carbon-cost-tutorial.ipynb). Arithmetic on real data, no model fitting |
-| 2 | 60 min | Discussion of the readings and the case below, in small groups and then all together |
-| 3 | 30 min | Drafting a model card for your final project |
-
-## Required reading
+## Suggested reading
 
 1. Kaack, L. H., Donti, P. L., Strubell, E., Kamiya, G., Creutzig, F., and Rolnick, D.
    (2022). Aligning artificial intelligence with climate change mitigation. *Nature Climate
@@ -89,46 +80,24 @@ trained model. Whose emissions are they: the company's, the users', or the grid'
    double by 2030. How can both be true? Which number should a policymaker look at, and
    which should you look at when you decide whether to use an AI tool?
 2. The same training run emits more than ten times as much CO₂ on some grids as on others
-   (see the notebook). Who should decide where a data center goes? Besides carbon, what
+   (see the [carbon-cost notebook](../../tutorials/week14-carbon-cost-tutorial.ipynb)). Who
+   should decide where a data center goes? Besides carbon, what
    should they weigh: local air quality, water, electricity prices for the neighbors?
 3. Companies often report the emissions of their AI as zero because they buy renewable
    energy contracts that match their electricity use. This is called market-based
    accounting. Is it a fair way to count? What would you want reported instead?
-4. A city trains a model to map fine particulate matter (PM2.5) from low-cost sensors.
-   deSouza and Kinney (2021) found that such sensors in the United States sit mostly in
-   wealthier, whiter, and more educated neighborhoods. Where will the model be most
-   accurate, where least, and who lives there? What would you change?
-5. AI weather models are trained on ERA5, the fifth reanalysis from the European Centre for
+4. AI weather models are trained on ERA5, the fifth reanalysis from the European Centre for
    Medium-Range Weather Forecasts. A reanalysis blends observations with a weather model,
    and where observations are sparse, much of it comes from the model. What can a single
    global skill score hide? How would you check a model for a region you care about?
-6. The convolutional networks that find methane plumes in satellite images (Week 11) can
+5. The convolutional networks that find methane plumes in satellite images (Week 11) can
    also help find oil and gas. Is a climate scientist responsible for how others use their
    methods? Does it matter whether the code is open?
-7. Messeri and Crockett (2024) warn that AI tools can give scientists an "illusion of
+6. Messeri and Crockett (2024) warn that AI tools can give scientists an "illusion of
    understanding". Where in your final project could that happen? What check would catch
    it?
-8. Of the three groups above, computing, applications, and system-level effects, which do
+7. Of the three groups above, computing, applications, and system-level effects, which do
    you think matters most for the climate? What evidence would change your mind?
-
-## In class: a model card for your final project
-
-A model card (Mitchell et al. 2019) is a short document that goes with a trained model and
-says what it is for, how it was tested, and where it fails. Draft one for your final project
-model, about a page long, under these headings:
-
-- **Intended use.** The question the model answers, and for whom.
-- **Not intended for.** Uses someone might try that the model does not support, such as a
-  different region, season, or climate.
-- **Training data.** Where it comes from, what period it covers, and where it is thin or
-  missing.
-- **Evaluation.** Your validation scheme, your baseline, and both scores.
-- **Where it fails.** The conditions under which its errors are largest.
-- **If someone acted on it.** Who could be affected by a wrong prediction, and how.
-- **Computing cost.** Roughly how long training took, and on what hardware.
-
-Most of this belongs in the limitations section of your paper. See item 6 under "What your
-analysis must include" on the [course home page](../../intro.md).
 
 ## Further reading
 
@@ -163,9 +132,6 @@ analysis must include" on the [course home page](../../intro.md).
   Musgrave, K. D., and Schumacher, A. (2024). Identifying and categorizing bias in AI/ML for
   Earth sciences. *Bulletin of the American Meteorological Society*, 105(3), E567–E583.
   <https://doi.org/10.1175/BAMS-D-23-0196.1>
-- deSouza, P., and Kinney, P. L. (2021). On the distribution of low-cost PM2.5 sensors in
-  the US: demographic and air quality associations. *Journal of Exposure Science &
-  Environmental Epidemiology*, 31(3), 514–524. <https://doi.org/10.1038/s41370-021-00328-2>
 - Mozaffari, A., et al. (2026). The rise of AI in weather and climate information and its
   impact on global inequality. arXiv:2603.05710. <https://arxiv.org/abs/2603.05710>. A
   preprint, not yet peer reviewed.
