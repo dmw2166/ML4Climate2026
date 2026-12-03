@@ -181,14 +181,14 @@ The authors list these limitations themselves.
 
 ## Background: three ways AI affects the climate
 
-Kaack et al. (2022) sort the effects of ML on emissions into three groups.
+[Kaack et al. (2022)](https://doi.org/10.1038/s41558-022-01377-7) sort the effects of ML on emissions into three groups.
 
 **Computing.** The electricity, water, and hardware used to train and run models. The
 International Energy Agency (IEA) estimates that data centers used about 485 TWh of
 electricity in 2025 and projects about 950 TWh by 2030, with AI the fastest-growing part
 (IEA 2026). In the United States, a Lawrence Berkeley National Laboratory report put all
 data centers at 176 TWh in 2023, 4.4% of electricity use, and projected 6.7 to 12% by 2028
-(Shehabi et al. 2024). The main reading measures this group for the largest US data
+([Shehabi et al. 2024](https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report)). The main reading measures this group for the largest US data
 centers. When the electricity comes from burning gas or coal, part of the cost is local:
 nitrogen oxides and fine particles in the air near the power source, on top of the CO₂ added
 to the global atmosphere. Slow grid connections are pushing US developers to build gas
@@ -202,8 +202,8 @@ more cheaply. Alpine et al. (2026) estimate that the second effect is larger tha
 
 **System-level effects.** How AI changes behavior and demand once it is everywhere. When
 each query gets cheaper, people make more queries, and total use can grow even as each query
-becomes more efficient. This is the rebound effect, also called Jevons' paradox (Luccioni et
-al. 2025).
+becomes more efficient. This is the rebound effect, also called Jevons' paradox ([Luccioni et
+al. 2025](https://arxiv.org/abs/2501.16548)).
 
 A fourth topic is closer to our own work: the ethics of building ML models for climate and
 environmental science. Who collected the training data, and where? Where will the model be
@@ -255,7 +255,7 @@ Questions for this case:
 
 1. The IEA (2026) finds that the energy used per AI task has been falling by at least a
    factor of ten a year, and Google reports that its median Gemini text prompt used 0.24
-   watt-hours in May 2025 (Elsworth et al. 2025). Yet data center electricity use grew 17%
+   watt-hours in May 2025 ([Elsworth et al. 2025](https://arxiv.org/abs/2508.15734)). Yet data center electricity use grew 17%
    in 2025 and is projected to double by 2030. How can both be true? Which number should a
    policymaker look at, and which should you look at when you decide whether to use an AI
    tool?
@@ -268,90 +268,9 @@ Questions for this case:
    also help find oil and gas, and Alpine et al. (2026) estimate that AI's help to fossil
    fuel producers outweighs its help to renewables. Is a climate scientist responsible for
    how others use their methods? Does it matter whether the code is open?
-4. Messeri and Crockett (2024) warn that AI tools can give scientists an "illusion of
-   understanding". Hao et al. (2026) find that scientists who use AI publish more and are
+4. [Messeri and Crockett (2024)](https://doi.org/10.1038/s41586-024-07146-0) warn that AI tools can give scientists an "illusion of
+   understanding". [Hao et al. (2026)](https://arxiv.org/abs/2412.07727) find that scientists who use AI publish more and are
    cited more, but that AI narrows the range of topics science studies. Where in your final
    project could either happen? What check would catch it?
 5. Of the three groups above, computing, applications, and system-level effects, which do
    you think matters most for the climate? What evidence would change your mind?
-
-## Further reading
-
-### Energy, water, and air
-
-- Shehabi, A., et al. (2024). *2024 United States Data Center Energy Usage Report*. Lawrence
-  Berkeley National Laboratory, LBNL-2001637.
-  <https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report>
-- Siddik, M. A. B., Shehabi, A., and Marston, L. (2021). The environmental footprint of data
-  centers in the United States. *Environmental Research Letters*, 16, 064017. The 2018
-  estimate that the main reading updates.
-- Xiao, T., Fuso Nerini, F., Matthews, H. D., Tavoni, M., and You, F. (2025). Environmental
-  impact and net-zero pathways for sustainable artificial intelligence servers in the USA.
-  *Nature Sustainability*, 8, 1541. Projections for AI servers specifically.
-- de Vries-Gao, A. (2026). The carbon and water footprints of data centers and what this
-  could mean for artificial intelligence. *Patterns*, 7(1).
-  <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12827721/>. Estimates that AI systems
-  emitted 32.6 to 79.7 million metric tons of CO₂ worldwide in 2025, argues that their
-  water use is underestimated, and calls for data center operators to report energy,
-  carbon, and water, with AI separated from other uses.
-- Aczel, M., Chamanara, S., Matin, M., Farsi, A., Marwala, T., and Madani, K. (2026).
-  *Environmental Cost of AI's Energy Use: Carbon, Water and Land Footprints*. United Nations
-  University Institute for Water, Environment and Health.
-  <https://doi.org/10.53328/INR26RMA002>. Adds water and land to carbon, and makes the point
-  that low-carbon electricity is not automatically low-water or low-land.
-- Elsworth, C., et al. (2025). Measuring the environmental impact of delivering AI at Google
-  scale. arXiv:2508.15734. <https://arxiv.org/abs/2508.15734>. Google's own measurement of
-  energy, carbon, and water per prompt. It has not been independently verified.
-- Li, P., Yang, J., Islam, M. A., and Ren, S. (2025). Making AI less "thirsty": uncovering
-  and addressing the secret water footprint of AI models. *Communications of the ACM*,
-  68(7), 54–61. Preprint: <https://arxiv.org/abs/2304.03271>
-- Han, Y., Wu, Z., Li, P., Wierman, A., and Ren, S. (2026). Health-informed computing:
-  estimating and addressing the public health impact of data centers. Accepted by
-  *Communications of the ACM*. Preprint: <https://arxiv.org/abs/2412.06288>. Models the air
-  pollution from data centers and the power plants and backup generators that serve them,
-  and projects more than $20 billion a year in US public health costs by 2028. In the most
-  affected counties, the cost per household can reach about seven times the national
-  average.
-
-### Efficiency and rebound
-
-- Luccioni, A. S., Strubell, E., and Crawford, K. (2025). From efficiency gains to rebound
-  effects: the problem of Jevons' paradox in AI's polarized environmental debate.
-  *Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency
-  (FAccT '25)*. Preprint: <https://arxiv.org/abs/2501.16548>
-
-### Bias and data gaps in Earth science
-
-- McGovern, A., Bostrom, A., McGraw, M., Chase, R. J., Gagne, D. J., Ebert-Uphoff, I.,
-  Musgrave, K. D., and Schumacher, A. (2024). Identifying and categorizing bias in AI/ML for
-  Earth sciences. *Bulletin of the American Meteorological Society*, 105(3), E567–E583.
-  <https://doi.org/10.1175/BAMS-D-23-0196.1>
-- Mozaffari, A., et al. (2026). The rise of AI in weather and climate information and its
-  impact on global inequality. arXiv:2603.05710. <https://arxiv.org/abs/2603.05710>. A
-  preprint, not yet peer reviewed.
-
-### Trust, understanding, and documentation
-
-- Hao, Q., Xu, F., Li, Y., and Evans, J. (2026). Artificial intelligence tools expand
-  scientists' impact but contract science's focus. *Nature*, 649, 1237. Preprint:
-  <https://arxiv.org/abs/2412.07727>. Across 41.3 million papers in the natural sciences,
-  scientists who used AI published about 3 times as many papers and received about 5 times
-  as many citations. But AI use narrowed the range of topics studied by 4.6% and reduced
-  engagement between scientists by 22%.
-- Messeri, L., and Crockett, M. J. (2024). Artificial intelligence and illusions of
-  understanding in scientific research. *Nature*, 627, 49–58.
-  <https://doi.org/10.1038/s41586-024-07146-0>
-- Mitchell, M., et al. (2019). Model cards for model reporting. *Proceedings of the
-  Conference on Fairness, Accountability, and Transparency*, 220–229.
-  <https://doi.org/10.1145/3287560.3287596>
-- Gebru, T., et al. (2021). Datasheets for datasets. *Communications of the ACM*, 64(12),
-  86–92. <https://doi.org/10.1145/3458723>
-
-### The wider view
-
-- Kaack, L. H., Donti, P. L., Strubell, E., Kamiya, G., Creutzig, F., and Rolnick, D.
-  (2022). Aligning artificial intelligence with climate change mitigation. *Nature Climate
-  Change*, 12, 518–527. <https://doi.org/10.1038/s41558-022-01377-7>. The three-group
-  framework used in the background section.
-- Rolnick, D., et al. (2022). Tackling climate change with machine learning. *ACM Computing
-  Surveys*, 55(2), 1–96. <https://doi.org/10.1145/3485128>
