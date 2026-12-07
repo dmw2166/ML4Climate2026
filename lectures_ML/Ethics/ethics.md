@@ -109,8 +109,12 @@ The authors list these limitations themselves.
   peak on hot afternoons, when the mix can differ. It may also miss power generated on site:
   dedicated gas or backup generators that are not in EPA's plant data would make the
   estimates too low.
-- **Average versus marginal.** Deciding where to build a new center calls for the emissions
-  of the plants that would respond to the new demand, which can differ from the average.
+- **Average versus marginal.** The paper splits up the emissions of today's grid in proportion
+  to use, so each data center is charged its region's average rate. Adding a new data center
+  changes emissions by a different amount. The extra demand is met by whichever plants can
+  still raise their output, usually gas, because nuclear, hydro and wind already run as much
+  as they can. That marginal rate can be well above the average. Deciding where to build a
+  new center calls for the marginal rate, which the paper does not estimate.
 - **Company accounting.** Renewable energy contracts and certificates that companies buy to
   report lower emissions are outside the scope.
 - **Restricted data.** The facility list is commercial and cannot be released. One author
