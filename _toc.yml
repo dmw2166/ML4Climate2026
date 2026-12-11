@@ -117,7 +117,8 @@ parts:
 
   - caption: "Week 14 — Foundation Models for Weather and Climate"
     chapters:
-    - file: lectures_ML/FoundationModels/foundationmodels   # stub
+    - file: lectures_ML/FoundationModels/foundationmodels
+    - file: tutorials/week14-foundation-models-tutorial
     # Reading, not covered in class:
     - file: lectures_ML/Emulation/emulation
     - file: tutorials/week13-emulation_tutorial      # file name predates the reshuffles
